@@ -49,7 +49,7 @@ function noh_insects_demo() {
 
 
   $(document).on('click', function(ev) {
-    var fly = fly(ev.clientX, ev.clientY);
+    var fly = insects.fly(ev.clientX, ev.clientY);
     demo.add(fly);
     fly.start();
   });

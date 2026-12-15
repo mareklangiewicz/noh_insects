@@ -128,7 +128,7 @@ rect = function(opt_width, opt_height, opt_color, opt_radius) {
   )
     .css('background-color', opt_color === undefined ? 'black' : opt_color);
   if(opt_radius)
-    rect.css('border-radius', opt_radius);
+    rect.css('border-radius', typeof opt_radius === 'number' ? opt_radius + 'px' : opt_radius);
   return rect;
 };
 

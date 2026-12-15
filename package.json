@@ -28,7 +28,8 @@
   },
   "homepage": "https://github.com/mareklangiewicz/noh_insects#readme",
   "dependencies": {
-    "noh.js": "^1.0.3"
+    "jquery": "4.1.0",
+    "noh.js": "git+https://github.com/mareklangiewicz/noh.git#f0cf863922b400873c8e625e679591d2fa014f3e"
   },
   "devDependencies": {
     "css-loader": "^2.1.0",
