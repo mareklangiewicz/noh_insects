@@ -96,7 +96,7 @@ function stests_toc(stests) {
 function noh_insects_tests() {
   return noh.div(
     noh.fancy(noh.h1("NOH Insects")),
-    noh.p("Please check the ", noh.a({href: "noh_doc.html"}, "documentation"), " first."),
+    noh.p("Please check the ", noh.a({href: "https://mareklangiewicz.pl/noh-docs/noh_doc.html"}, "documentation"), " first."),
     noh.fancy(noh.h3("TOC")),
     stests_toc(tests),
     runstests(tests)

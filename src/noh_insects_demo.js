@@ -38,7 +38,7 @@ function noh_insects_demo() {
   var demo_forest = forest();
   var demo = noh.div(
     noh.fancy(noh.h1("NOH Insects demo")),
-    noh.p("Please check the ", noh.a({href: "noh_doc.html"}, "NOH library documentation"), " first."),
+    noh.p("Please check the ", noh.a({href: "https://mareklangiewicz.pl/noh-docs/noh_doc.html"}, "NOH library documentation"), " first."),
     noh.p("Please check ", noh.a({href: "noh_insects_tests.html"}, "NOH insects tests"), " too."),
     noh.p("Click somewhere to leave a fly on the screen :-)"),
     noh.p("TODO: implement some big spiders and other insects :-)"),
