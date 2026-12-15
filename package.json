@@ -5,8 +5,8 @@
   "main": "dist/noh_insects.js",
   "scripts": {
     "build": "webpack",
-    "start": "webpack-dev-server --entry ./src/noh_insects_tests.js --output-filename ./dist/noh_insects_tests.js --open-page ./noh_insects_tests.html",
-    "demo": "webpack-dev-server --entry ./src/noh_insects_demo.js --output-filename ./dist/noh_insects_demo.js --open-page ./noh_insects_demo.html"
+    "start": "webpack serve",
+    "demo": "webpack serve --env demo"
   },
   "repository": {
     "type": "git",
@@ -29,13 +29,13 @@
   "homepage": "https://github.com/mareklangiewicz/noh_insects#readme",
   "dependencies": {
     "jquery": "4.1.0",
-    "noh.js": "git+https://github.com/mareklangiewicz/noh.git#f0cf863922b400873c8e625e679591d2fa014f3e"
+    "noh.js": "git+https://github.com/mareklangiewicz/noh.git#8d139c2f434207a1cb9a0030c6efa39f02fdd337"
   },
   "devDependencies": {
-    "css-loader": "^2.1.0",
-    "style-loader": "^0.23.1",
-    "webpack": "^4.29.5",
-    "webpack-cli": "^3.2.3",
-    "webpack-dev-server": "^3.2.0"
+    "css-loader": "^7.1.5",
+    "style-loader": "^4.0.0",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.3",
+    "webpack-dev-server": "^6.3.0"
   }
 }
